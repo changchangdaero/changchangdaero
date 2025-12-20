@@ -1,4 +1,4 @@
-**Engineering × Literature Hybrid**
+**IT Engineering × Literature Hybrid**
 
 - ✍️ Emerging Artist (Literary Arts), Korea Artists Welfare Foundation (KAWF)
 - 📚 Information & Communication Engineering + AI/ICT Convergence
