@@ -32,7 +32,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
-## 💼 Career
+## 💼 Experience
 
 - **Jul 2025 – Jan 2026** | Trainee @ **LG CNS AM Inspire Camp**
   - Learned the end-to-end DevOps process across Frontend (React), Backend (Java/Spring Boot), and Infrastructure (AWS, Jenkins)
