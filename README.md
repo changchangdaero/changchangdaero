@@ -1,4 +1,4 @@
-<h2 align="center">Hi, I'm Changmin Yoo 👋</h2>
+
 <p align="center">
   <b>Engineering × Literature</b><br/>
   <a href="https://changmin.dev">changmin.dev</a>
@@ -8,7 +8,7 @@
 
 ## 🏆 Awards
 
-- **Excellence Award**, LG CNS AM INSPIRE CAMP — SentiStock (Frontend), 2026
+- **Excellence Award**, LG CNS AM INSPIRE CAMP — SentiStock (Frontend)
 - **Bronze Prize**, Undergraduate Paper Competition — Korean Institute of Information Technology, 2026
 - **Gold Prize**, Undergraduate Paper Competition — Korea Logistics Research Association, 2026
 - **Grand Prize**, Startup Idea Competition — Korean Society of Entrepreneurship, 2026
@@ -34,12 +34,12 @@
 
 ## 💼 Career
 
-- **Sep 2026 – Nov 2026** | Member (1st Cohort) @ **ORCA AI Academic Club**
-  - Studied the fundamentals of machine learning and deep learning, and carried out an app development project
-- **Aug 2026** | Completed @ **Comento Linux Operations Bootcamp**
-  - Designed and operated a 3-tier service (Nginx · Node.js · PostgreSQL) on 4 VMs with Prometheus/Grafana monitoring and load testing
 - **Jul 2025 – Jan 2026** | Trainee @ **LG CNS AM Inspire Camp**
   - Learned the end-to-end DevOps process across Frontend (React), Backend (Java/Spring Boot), and Infrastructure (AWS, Jenkins)
+- **Aug 2026** | Completed @ **Comento Linux Operations Bootcamp**
+  - Designed and operated a 3-tier service (Nginx · Node.js · PostgreSQL) on 4 VMs with Prometheus/Grafana monitoring and load testing
+- **Sep 2026 – Nov 2026** | Member (1st Cohort) @ **ORCA, Myongji University AI Academic Club**
+  - Studied the fundamentals of machine learning and deep learning, and carried out an app development project
 
 ## ✍️ Writing
 
