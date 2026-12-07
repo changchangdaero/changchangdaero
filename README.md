@@ -11,6 +11,7 @@
 - **Excellence Award**, LG CNS AM INSPIRE CAMP — SentiStock (Frontend)
 - **Bronze Prize**, Undergraduate Paper Competition — Korean Institute of Information Technology, 2026
 - **Grand Prize**, Startup Idea Competition — Korean Society of Entrepreneurship, 2026
+- **Honorable Mention**, Capstone Design Competition — Korean Institute of Electrical Engineers (Busan Branch), 2026
 
 ## 💻 Tech Stack
 
